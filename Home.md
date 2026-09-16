@@ -6,3 +6,4 @@ For installation and everyday use, see the [README](https://github.com/coffeemus
 ## Troubleshooting
 
 - [Windows shows the old LizTerm icon](Windows-shows-the-old-LizTerm-icon)
+- [LizTerm doesn't start after upgrading on Windows](LizTerm-doesn't-start-after-upgrading-on-Windows)
